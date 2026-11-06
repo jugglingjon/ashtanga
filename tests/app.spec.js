@@ -72,9 +72,9 @@ test('expanding a posture shows its vinyasa count', async ({ page }) => {
   const row = page.locator('.pose', { has: page.locator('.pose-sk', { hasText: /^Paschimottanasana$/ }) }).first();
   await row.locator('.pose-row').click();
   await expect(row.locator('.pose-row')).toHaveAttribute('aria-expanded', 'true');
-  await expect(row.locator('.meta')).toContainText('Vinyasas16');
-  await expect(row.locator('.meta')).toContainText('State9');
-  await expect(row.locator('.step.is-state .step-n')).toHaveText(['9']);
+  await expect(row.locator('.pill')).toContainText('14');
+  await expect(row.locator('.meta')).toHaveCount(0);
+  await expect(row.locator('.step.is-state .step-n')).toHaveText(['7', '9', '9']);
 
   // Grouped steps expand to show each vinyasa.
   const group = row.locator('.step-group-toggle').first();
@@ -88,7 +88,7 @@ test('a sub-posture shows its place in the parent count', async ({ page }) => {
   await expect(row.locator('.pill')).toContainText('8');
   await row.locator('.pose-row').click();
   await expect(row.locator('.detail-lead')).toContainText('Kurmasana');
-  await expect(row.locator('.step.is-focus .step-n')).toHaveText(['8']);
+  await expect(row.locator('.step.is-focus .step-n')).toHaveText(['8', '9']);
 });
 
 test('reference sheet: tabs, video link, pager and back gesture', async ({ page }) => {

@@ -31,13 +31,21 @@ export function getSteps(pose) {
   return expanded.get(pose.id);
 }
 
+/**
+ * Total vinyasas. An excerpt lists only the steps specific to the posture
+ * (e.g. Halasana's Ashtau), so its declared total is used.
+ */
+export function totalOf(pose) {
+  return pose.excerpt ? pose.vinyasas : getSteps(pose).total;
+}
+
 /** For a pose that is part of another's count ("of"), the parent and the vinyasa numbers it occupies. */
 export function getParentCount(pose) {
   if (!pose.of) return null;
   const parent = poses[pose.of];
-  const { groups, total } = getSteps(parent);
+  const { groups } = getSteps(parent);
   const at = groups.filter((g) => g.kind === 'step' && g.p === pose.id && g.n).map((g) => g.n);
-  return { parent, total, at };
+  return { parent, total: totalOf(parent), at: [...new Set(at)] };
 }
 
 /** What the count pill shows on a row. */
@@ -54,7 +62,7 @@ export function countBadge(pose) {
     }
     return { value: hold, unit: 'br', label: `Hold ${hold} breaths` };
   }
-  const { total } = getSteps(pose);
+  const total = totalOf(pose);
   return { value: total, unit: 'vin', label: `${total} vinyasas` };
 }
 

@@ -2,7 +2,7 @@ import { SANSKRIT_COUNT } from '../lib/steps.js';
 import { escapeHtml } from '../lib/search.js';
 import { icon } from '../icons.js';
 
-export function holdLabel(h) {
+function holdLabel(h) {
   return typeof h === 'string' && /[a-z]/i.test(h) ? h : `${h} breaths`;
 }
 
@@ -11,13 +11,13 @@ function step(s, focus) {
   if (!s.n) cls.push('is-between');
   if (s.h) cls.push('is-state');
   if (focus && s.p === focus) cls.push('is-focus');
-  const breath = s.b === 'in' ? 'Inhale' : 'Exhale';
+  const breath = { in: ['↑', 'Inhale'], ex: ['↓', 'Exhale'] }[s.b];
   return `<li class="${cls.join(' ')}">
     <span class="step-n">${s.n ?? ''}</span>
     <span class="step-body">
-      <span class="breath breath-${s.b}"><span aria-hidden="true">${s.b === 'in' ? '↑' : '↓'}</span> ${breath}</span>
+      ${breath ? `<span class="breath breath-${s.b}"><span aria-hidden="true">${breath[0]}</span> ${breath[1]}</span>` : ''}
       ${s.n && SANSKRIT_COUNT[s.n] ? `<span class="count-word" lang="sa-Latn">${SANSKRIT_COUNT[s.n]}</span>` : ''}
-      <span class="step-m">${escapeHtml(s.m)}</span>
+      ${s.m ? `<span class="step-m">${escapeHtml(s.m)}</span>` : ''}
       ${s.h ? `<span class="hold">${holdLabel(s.h)}</span>` : ''}
     </span>
   </li>`;

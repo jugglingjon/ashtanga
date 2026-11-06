@@ -60,17 +60,21 @@ Each posture is defined once and referenced by id from the series files.
 "paschimottanasana": {
   "sanskrit": "Paschimottanasana",
   "english": "Seated Forward Bend",
-  "meaning": "Intense stretch of the west (back of the body)",
   "drishti": "Padhayoragrai (toes)",
-  "vinyasas": 16,
+  "vinyasas": 14,
   "steps": [
     "@sun",
-    { "b": "in", "m": "Jump or step through to sit in Dandasana", "p": "dandasana" },
-    { "b": "in", "m": "Hold the big toes, lift the chest and look up" },
-    { "b": "ex", "m": "Fold forward over the legs", "h": 5 },
-    { "b": "in", "m": "Lift the head and chest" },
-    "@vinyasa",
-    "@close"
+    { "b": "in", "m": "Jump through, Dandasana", "h": 5, "p": "dandasana" },
+    { "b": "ex", "m": "", "u": true },
+    { "b": "in", "m": "Hold toes (A), look up" },
+    { "b": "ex", "m": "Fold", "h": 5 },
+    { "b": "in", "m": "Look up, lengthen" },
+    { "b": "ex", "m": "", "u": true },
+    { "n": 8, "b": "in", "m": "Take your wrist (D), look up" },
+    { "b": "ex", "m": "Fold", "h": 5 },
+    { "b": "in", "m": "Look up, lengthen" },
+    { "b": "ex", "m": "", "u": true },
+    "@vinyasa"
   ],
   "alignment": ["…"],
   "modifications": ["…"]
@@ -79,10 +83,11 @@ Each posture is defined once and referenced by id from the series files.
 
 | Field | Meaning |
 | --- | --- |
-| `steps` | Each object is one vinyasa: `b` breath (`in`/`ex`), `m` movement, `h` breaths held (marks the state), `u: true` for a transition that isn't counted, `p` the id of a sub-posture this step belongs to. Strings starting with `@` insert a template from `templates.json`. |
-| `vinyasas` | Optional documented total. The validator fails if the steps don't add up to it. |
+| `steps` | Each object is one vinyasa: `b` breath (`in`/`ex`, left out when none is given), `m` movement, `h` breaths held (marks the state), `u: true` for a breath or movement between counts, `p` the id of a sub-posture this step belongs to, `n` to set the count number (to start part-way, as Parivrtta Trikonasana starts at Dve, or to repeat numbers, as Paschimottanasana counts Ashtau to Dasha once per grip). Strings starting with `@` insert a template from `templates.json`. |
+| `vinyasas` | The documented total. The validator fails if the steps don't add up to it. |
+| `excerpt` | `true` when only the posture's own steps are listed (Halasana's Ashtau, for example); `vinyasas` then gives the full count. |
 | `of` | For a posture counted inside another (Supta Kurmasana inside Kurmasana): the parent's id. Its steps are shown with this posture's vinyasas highlighted. |
-| `flow` | For the finishing sequence: steps are shown without numbers. |
+| `flow` | Steps are shown without numbers (Savasana). |
 | `sides` | `true` if practiced on both sides. |
 | `pending` | `true` when cues haven't been written yet; the sheet shows a note instead. |
 | `image` | `{ "src": "images/poses/navasana.jpg", "alt": "…", "credit": "…" }`. Put files in `public/images/poses/`. Until then the app shows a placeholder. |
@@ -90,9 +95,8 @@ Each posture is defined once and referenced by id from the series files.
 
 ## About the counts
 
-- **Method**: counts use the traditional full-vinyasa method, counted from Samasthitih and back, as taught at KPJAYI (Sharath Jois). Kino MacGregor teaches the same method. Her and Matthew Sweeney's posture-by-posture charts aren't freely available, so this app uses the KPJAYI count.
-- **Primary Series**: totals and state numbers follow the traditional count (`vinyasas` is set and checked).
-- **Intermediate, Third and Fourth**: counts are built with the same full-vinyasa pattern and may differ from published charts.
+- **Primary Series**: follows a reference Sanskrit vinyasa count. Ekam to Shat take you from Samasthitih to Down Dog, and each posture's count ends back in Down Dog. Each posture's `vinyasas` matches the reference's total and is checked by the validator.
+- **Intermediate, Third and Fourth**: counts are reconstructed with the full-vinyasa pattern (from Samasthitih and back to standing) and may differ from published charts.
 - **Fourth Series**: the posture list varies the most between sources, especially after Marichyasana H, and several postures are marked `pending`.
 
 Everything should be reviewed by a qualified teacher before you rely on it.

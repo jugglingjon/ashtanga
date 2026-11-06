@@ -3,32 +3,32 @@
     "label": "Sun Salutation entry",
     "summary": "Arms up, fold, look up, jump back, Up Dog, Down Dog",
     "steps": [
-      { "b": "in", "m": "From Samasthitih, raise the arms overhead" },
-      { "b": "ex", "m": "Fold forward, hands beside the feet" },
-      { "b": "in", "m": "Lift the head and lengthen the spine" },
-      { "b": "ex", "m": "Jump or step back to Chaturanga Dandasana" },
-      { "b": "in", "m": "Urdhva Mukha Svanasana (Up Dog)" },
-      { "b": "ex", "m": "Adho Mukha Svanasana (Down Dog)" }
+      { "b": "in", "m": "Arms up" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Look up, lengthen" },
+      { "b": "ex", "m": "Jump back, Chaturanga" },
+      { "b": "in", "m": "Upward-Facing Dog" },
+      { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
   "sun4": {
     "label": "Sun Salutation entry",
     "summary": "Arms up, fold, look up, jump back to Chaturanga",
     "steps": [
-      { "b": "in", "m": "From Samasthitih, raise the arms overhead" },
-      { "b": "ex", "m": "Fold forward, hands beside the feet" },
-      { "b": "in", "m": "Lift the head and lengthen the spine" },
-      { "b": "ex", "m": "Jump or step back to Chaturanga Dandasana" }
+      { "b": "in", "m": "Arms up" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Look up, lengthen" },
+      { "b": "ex", "m": "Jump back, Chaturanga" }
     ]
   },
   "vinyasa": {
     "label": "Vinyasa",
     "summary": "Lift up, jump back, Up Dog, Down Dog",
     "steps": [
-      { "b": "in", "m": "Cross the legs, press the hands down and lift up (Utpluthih)" },
-      { "b": "ex", "m": "Swing back to Chaturanga Dandasana" },
-      { "b": "in", "m": "Up Dog" },
-      { "b": "ex", "m": "Down Dog" }
+      { "b": "in", "m": "Lift up" },
+      { "b": "ex", "m": "Jump back, Chaturanga" },
+      { "b": "in", "m": "Upward-Facing Dog" },
+      { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
   "vinyasa-bakasana": {
@@ -49,6 +49,16 @@
       { "b": "ex", "m": "Land in Chaturanga Dandasana" },
       { "b": "in", "m": "Up Dog" },
       { "b": "ex", "m": "Down Dog" }
+    ]
+  },
+  "chakrasana": {
+    "label": "Vinyasa",
+    "summary": "Chakrasana, Chaturanga, Up Dog, Down Dog",
+    "steps": [
+      { "b": "in", "m": "Chakrasana" },
+      { "b": "ex", "m": "Chaturanga", "u": true },
+      { "b": "in", "m": "Upward-Facing Dog" },
+      { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
   "back": {

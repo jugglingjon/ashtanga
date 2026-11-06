@@ -80,14 +80,26 @@ for (const pose of Object.values(poses)) {
     continue;
   }
   if (!pose.flow) {
-    if (pose.vinyasas && pose.vinyasas !== result.total) {
+    if (pose.excerpt) {
+      // An excerpt lists only part of the count, so it can't add up to the total.
+      if (!pose.vinyasas) errors.push(`${id}: an excerpt needs "vinyasas" (the full count)`);
+      else if (result.total > pose.vinyasas) {
+        errors.push(`${id}: steps reach vinyasa ${result.total} but "vinyasas" says ${pose.vinyasas}`);
+      }
+    } else if (pose.vinyasas && pose.vinyasas !== result.total) {
       errors.push(`${id}: steps add up to ${result.total} vinyasas but "vinyasas" says ${pose.vinyasas}`);
     }
-    if (!result.states.length && !pose.dynamic) warnings.push(`${id}: no held (state) vinyasa`);
+    const held = pose.steps.some((s) => typeof s === 'object' && s.h);
+    if (!held && !pose.dynamic) warnings.push(`${id}: no held (state) vinyasa`);
   }
   for (const step of pose.steps) {
-    if (typeof step === 'object' && !['in', 'ex'].includes(step.b)) {
+    if (typeof step !== 'object') continue;
+    // A step may leave out the breath (e.g. "Cross feet"), but must not misspell it.
+    if (step.b !== undefined && !['in', 'ex'].includes(step.b)) {
       errors.push(`${id}: step "${step.m}" has breath "${step.b}"`);
+    }
+    if (step.n !== undefined && !(Number.isInteger(step.n) && step.n > 0)) {
+      errors.push(`${id}: step "${step.m}" has count "${step.n}"`);
     }
   }
 }

@@ -1,6 +1,6 @@
 import { getSteps, getParentCount, countBadge, youtubeUrl } from '../lib/data.js';
 import { escapeHtml, highlight, matches } from '../lib/search.js';
-import { renderSteps, holdLabel } from './steps.js';
+import { renderSteps } from './steps.js';
 import { icon } from '../icons.js';
 
 const storage = {
@@ -59,38 +59,24 @@ function section(series, sec) {
   </section>`;
 }
 
-function meta(label, value, iconName, wide = false) {
-  return `<div class="meta-item${wide ? ' is-wide' : ''}">${icon(iconName)}<dt>${label}</dt><dd>${escapeHtml(value)}</dd></div>`;
-}
-
 function detail(item) {
   const { pose } = item;
-  const items = [];
   let lead = '';
   let steps;
 
   if (pose.of) {
-    const { parent, total, at } = getParentCount(pose);
-    items.push(meta('Vinyasa', `${at.join(' · ')} of ${total}`, 'align'));
+    const { parent } = getParentCount(pose);
     lead = `<p class="detail-lead">Counted within <b>${escapeHtml(parent.sanskrit)}</b>. This posture's steps are highlighted.</p>`;
     steps = renderSteps(getSteps(parent), { focus: pose.id });
-  } else if (pose.flow) {
-    const hold = pose.steps.find((s) => s.h)?.h;
-    items.push(meta('Count', 'Continuous flow', 'align'));
-    if (hold) items.push(meta('Hold', holdLabel(hold), 'check'));
-    steps = renderSteps(getSteps(pose));
   } else {
-    const { total, states } = getSteps(pose);
-    items.push(meta('Vinyasas', String(total), 'align'));
-    if (states.length) items.push(meta('State', states.join(' · '), 'check'));
+    if (pose.excerpt) {
+      lead = `<p class="detail-lead">Only this posture's part of its ${pose.vinyasas}-vinyasa count is shown; it follows straight on from the posture before.</p>`;
+    }
     steps = renderSteps(getSteps(pose));
   }
-  if (pose.sides) items.push(meta('Sides', 'Right, then left', 'sides'));
-  items.push(meta('Drishti', pose.drishti, 'eye', true));
 
   return `<div class="detail">
     ${pose.meaning ? `<p class="detail-meaning">“${escapeHtml(pose.meaning)}”</p>` : ''}
-    <dl class="meta">${items.join('')}</dl>
     ${lead}
     ${steps}
     ${pose.note ? `<p class="detail-note">${escapeHtml(pose.note)}</p>` : ''}

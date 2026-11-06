@@ -26,10 +26,10 @@ test.describe('search', () => {
 test.describe('vinyasa count', () => {
   test('numbers steps through templates and finds the state', () => {
     const { total, states, groups } = expandSteps(primary.paschimottanasana, templates);
-    expect(total).toBe(16);
-    expect(states).toEqual([9]);
+    expect(total).toBe(14);
+    expect(states).toEqual([7, 9]);
     expect(groups[0]).toMatchObject({ kind: 'template', key: 'sun', from: 1, to: 6 });
-    expect(groups.at(-1)).toMatchObject({ kind: 'template', key: 'close', from: 15, to: 16 });
+    expect(groups.at(-1)).toMatchObject({ kind: 'template', key: 'vinyasa', from: 11, to: 14 });
   });
 
   test('unnumbered transitions do not advance the count', () => {
@@ -38,9 +38,16 @@ test.describe('vinyasa count', () => {
     expect(states).toEqual([2, 4, 7, 9, 11, 14]);
   });
 
+  test('a repeated count number does not advance the total', () => {
+    // Paschimottanasana repeats vinyasa 8 for the second grip.
+    const { groups } = expandSteps(primary.paschimottanasana, templates);
+    const counted = groups.filter((g) => g.kind === 'step' && g.n).map((g) => g.n);
+    expect(counted).toEqual([7, 8, 9, 10, 8, 9, 10]);
+  });
+
   test('two-sided seated postures have a state on each side', () => {
     const { total, states } = expandSteps(primary['janu-sirsasana-a'], templates);
-    expect(total).toBe(22);
+    expect(total).toBe(20);
     expect(states).toEqual([8, 15]);
   });
 });

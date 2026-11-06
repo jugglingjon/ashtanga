@@ -101,10 +101,11 @@ function aboutContent() {
         Highlighted rows are the <em>state</em> of the posture, where you stay for the breaths shown.
         Grouped rows such as <b>Sun Salutation entry</b> or <b>Vinyasa</b> expand to show every step.</p>
       <h3>About the counts</h3>
-      <p>Counts follow the traditional full-vinyasa method, counted from Samasthitih and back,
-        as taught by Sharath Jois and Kino MacGregor. The Primary Series totals match the traditional count.
-        Intermediate, Third and Fourth Series counts use the same pattern and may differ from published charts.
-        In daily Mysore practice you usually flow from Down Dog straight into the next posture.</p>
+      <p>The Primary Series follows the traditional Sanskrit vinyasa count. Ekam to Shat take you from
+        Samasthitih to Down Dog, and each posture's count ends back in Down Dog, ready for the next one.
+        Rows without a number are breaths or movements between counts.
+        Intermediate, Third and Fourth Series counts are reconstructed with the full-vinyasa pattern
+        (from Samasthitih and back to standing) and may differ from published charts.</p>
       <h3>Drishti (gaze points)</h3>
       <dl class="glossary">${glossary.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
       <h3>Photos and videos</h3>
