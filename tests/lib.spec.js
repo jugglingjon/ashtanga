@@ -5,6 +5,7 @@ import { expandSteps } from '../src/lib/steps.js';
 
 const templates = JSON.parse(readFileSync(new URL('../src/data/templates.json', import.meta.url)));
 const primary = JSON.parse(readFileSync(new URL('../src/data/poses/primary.json', import.meta.url)));
+const intermediate = JSON.parse(readFileSync(new URL('../src/data/poses/intermediate.json', import.meta.url)));
 
 test.describe('search', () => {
   test('ignores case, accents, spaces and hyphens', () => {
@@ -49,5 +50,38 @@ test.describe('vinyasa count', () => {
     const { total, states } = expandSteps(primary['janu-sirsasana-a'], templates);
     expect(total).toBe(20);
     expect(states).toEqual([8, 15]);
+  });
+
+  test('Intermediate: Tittibhasana A, B and C each take a count of their own', () => {
+    const { total, states } = expandSteps(intermediate['tittibhasana-a'], templates);
+    expect(total).toBe(14);
+    expect(states).toEqual([7, 8, 9]);
+  });
+
+  test('Intermediate: belly backbends lower to the floor at Chatvari', () => {
+    const { total, groups } = expandSteps(intermediate['shalabhasana-a'], templates);
+    expect(total).toBe(8);
+    expect(groups[0]).toMatchObject({ kind: 'template', key: 'sun3', from: 1, to: 3 });
+    expect(groups[1]).toMatchObject({ kind: 'step', n: 4, b: 'ex' });
+  });
+
+  test('Intermediate: Bakasana B and the seven headstands are counted on their own', () => {
+    const ids = [
+      'bakasana-b',
+      ...['a', 'b', 'c'].map((x) => `mukta-hasta-sirsasana-${x}`),
+      ...['a', 'b', 'c', 'd'].map((x) => `baddha-hasta-sirsasana-${x}`)
+    ];
+    for (const id of ids) {
+      expect(intermediate[id].of, id).toBeUndefined();
+      const { total, states } = expandSteps(intermediate[id], templates);
+      expect(total, id).toBe(11);
+      expect(states, id).toEqual([8]);
+    }
+  });
+
+  test('Intermediate: Karandavasana ends standing', () => {
+    const { total, groups } = expandSteps(intermediate.karandavasana, templates);
+    expect(total).toBe(15);
+    expect(groups.at(-1)).toMatchObject({ kind: 'step', m: 'Samasthitih', n: null });
   });
 });

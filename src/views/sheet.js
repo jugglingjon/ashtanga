@@ -101,10 +101,10 @@ function aboutContent() {
         Highlighted rows are the <em>state</em> of the posture, where you stay for the breaths shown.
         Grouped rows such as <b>Sun Salutation entry</b> or <b>Vinyasa</b> expand to show every step.</p>
       <h3>About the counts</h3>
-      <p>The Primary Series follows the traditional Sanskrit vinyasa count. Ekam to Shat take you from
-        Samasthitih to Down Dog, and each posture's count ends back in Down Dog, ready for the next one.
+      <p>The Primary and Intermediate Series follow traditional Sanskrit vinyasa counts. Ekam to Shat take you
+        from Samasthitih to Down Dog, and most postures' counts end back in Down Dog, ready for the next one.
         Rows without a number are breaths or movements between counts.
-        Intermediate, Third and Fourth Series counts are reconstructed with the full-vinyasa pattern
+        Third and Fourth Series counts are reconstructed with the full-vinyasa pattern
         (from Samasthitih and back to standing) and may differ from published charts.</p>
       <h3>Drishti (gaze points)</h3>
       <dl class="glossary">${glossary.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>

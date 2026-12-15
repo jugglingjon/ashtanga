@@ -91,6 +91,15 @@ test('a sub-posture shows its place in the parent count', async ({ page }) => {
   await expect(row.locator('.step.is-focus .step-n')).toHaveText(['8', '9']);
 });
 
+test('an Intermediate sub-posture shows its place in the parent count', async ({ page }) => {
+  await page.goto('/#/intermediate');
+  const row = page.locator('.pose', { has: page.locator('.pose-sk', { hasText: /^Tittibhasana C$/ }) });
+  await expect(row.locator('.pill')).toContainText('9');
+  await row.locator('.pose-row').click();
+  await expect(row.locator('.detail-lead')).toContainText('Tittibhasana A');
+  await expect(row.locator('.step.is-focus .step-n')).toHaveText(['9']);
+});
+
 test('reference sheet: tabs, video link, pager and back gesture', async ({ page }) => {
   await page.goto('/#/primary');
   const row = page.locator('.pose', { has: page.locator('.pose-sk', { hasText: /^Navasana$/ }) });

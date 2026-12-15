@@ -11,6 +11,15 @@
       { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
+  "sun3": {
+    "label": "Sun Salutation entry",
+    "summary": "Arms up, fold, look up",
+    "steps": [
+      { "b": "in", "m": "Arms up" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Look up, lengthen" }
+    ]
+  },
   "sun4": {
     "label": "Sun Salutation entry",
     "summary": "Arms up, fold, look up, jump back to Chaturanga",
@@ -31,14 +40,21 @@
       { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
-  "vinyasa-bakasana": {
+  "jump-back": {
     "label": "Vinyasa",
-    "summary": "Bakasana, jump back, Up Dog, Down Dog",
+    "summary": "Jump back, Up Dog, Down Dog",
     "steps": [
-      { "b": "in", "m": "Bend the knees onto the upper arms in Bakasana" },
-      { "b": "ex", "m": "Jump back to Chaturanga Dandasana" },
-      { "b": "in", "m": "Up Dog" },
-      { "b": "ex", "m": "Down Dog" }
+      { "b": "ex", "m": "Jump back, Chaturanga" },
+      { "b": "in", "m": "Upward-Facing Dog" },
+      { "b": "ex", "m": "Downward-Facing Dog" }
+    ]
+  },
+  "dogs": {
+    "label": "Vinyasa",
+    "summary": "Up Dog, Down Dog",
+    "steps": [
+      { "b": "in", "m": "Upward-Facing Dog" },
+      { "b": "ex", "m": "Downward-Facing Dog" }
     ]
   },
   "vinyasa-chakrasana": {

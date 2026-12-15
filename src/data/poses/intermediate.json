@@ -5,13 +5,13 @@
     "meaning": "Noose",
     "drishti": "Parsva (side)",
     "sides": true,
+    "vinyasas": 12,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump the feet between the hands into a deep squat, feet and knees together, heels down" },
-      { "b": "ex", "m": "Twist to the right, wrap the left arm around the shins and bind behind the back", "h": 5 },
-      { "b": "ex", "m": "Release, twist to the left and bind", "h": 5 },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump forward" },
+      { "b": "ex", "m": "Twist left", "h": 5, "u": true },
+      { "m": "Twist right", "h": 5 },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep the heels grounded and the knees together.",
@@ -29,17 +29,19 @@
     "meaning": "Heron",
     "drishti": "Padhayoragrai (toes)",
     "sides": true,
+    "vinyasas": 20,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; fold the right leg back beside the hip, lift the left leg straight up holding the foot with both hands; look up" },
-      { "b": "ex", "m": "Draw the leg toward the face, chin toward the shin", "h": 5 },
-      { "b": "in", "m": "Lift the head" },
+      { "b": "in", "m": "Jump through, bind hands around left foot, straight arms" },
+      { "b": "ex", "m": "Chin to shin", "h": 5 },
+      { "b": "in", "m": "Straight arms" },
+      { "b": "ex", "m": "", "u": true },
       "@vinyasa",
-      { "b": "in", "m": "Jump through; fold the left leg back, lift the right leg; look up" },
-      { "b": "ex", "m": "Draw the leg toward the face, chin toward the shin", "h": 5 },
-      { "b": "in", "m": "Lift the head" },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, bind hands around right foot, straight arms" },
+      { "b": "ex", "m": "Chin to shin", "h": 5 },
+      { "b": "in", "m": "Straight arms" },
+      { "b": "ex", "m": "", "u": true },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep both sit bones grounded.",
@@ -57,13 +59,14 @@
     "english": "Locust Pose A",
     "meaning": "Locust",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 8,
     "note": "Shalabhasana A and B share one count.",
     "steps": [
-      "@sun4",
-      { "b": "in", "m": "Lower onto the belly, arms alongside the body, palms up; lift the chest and the legs", "h": 5, "p": "shalabhasana-a" },
-      { "b": "in", "m": "Place the palms under the shoulders and lift the chest and legs again", "h": 5, "p": "shalabhasana-b" },
-      "@prone",
-      "@close"
+      "@sun3",
+      { "b": "ex", "m": "Jump back to Chaturanga, hold, lower" },
+      { "b": "in", "m": "Position A", "h": 5, "p": "shalabhasana-a" },
+      { "b": "in", "m": "Position B", "h": 5, "p": "shalabhasana-b" },
+      "@dogs"
     ],
     "alignment": [
       "Keep the legs together and active, toes pointed.",
@@ -95,11 +98,12 @@
     "english": "Frog Pose",
     "meaning": "Frog",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 7,
     "steps": [
-      "@sun4",
-      { "b": "in", "m": "Lower onto the belly; bend the knees and place the hands on top of the feet, fingers forward; press the feet down and lift the chest", "h": 5 },
-      "@prone",
-      "@close"
+      "@sun3",
+      { "b": "ex", "m": "Jump back to Chaturanga, hold, lower" },
+      { "b": "in", "m": "Take position", "h": 5 },
+      "@dogs"
     ],
     "alignment": [
       "Point the fingers forward like the toes.",
@@ -116,11 +120,12 @@
     "english": "Bow Pose",
     "meaning": "Bow",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 7,
     "steps": [
-      "@sun4",
-      { "b": "in", "m": "Lower onto the belly; bend the knees, hold the ankles and lift the chest and knees", "h": 5 },
-      "@prone",
-      "@close"
+      "@sun3",
+      { "b": "ex", "m": "Jump back to Chaturanga, hold, lower" },
+      { "b": "in", "m": "Take position", "h": 5 },
+      "@dogs"
     ],
     "alignment": [
       "Kick the feet into the hands to lift.",
@@ -138,15 +143,16 @@
     "meaning": "Side bow",
     "drishti": "Nasagrai (tip of the nose)",
     "sides": true,
+    "vinyasas": 11,
     "steps": [
-      "@sun4",
-      { "b": "in", "m": "Lower onto the belly, hold the ankles and lift into Dhanurasana" },
-      { "b": "ex", "m": "Roll onto the right side, keeping the bow", "h": 5 },
-      { "b": "in", "m": "Roll back through center" },
-      { "b": "ex", "m": "Roll onto the left side", "h": 5 },
-      { "b": "in", "m": "Roll back to center, then release" },
-      "@prone",
-      "@close"
+      "@sun3",
+      { "b": "ex", "m": "Jump back to Chaturanga, hold, lower" },
+      { "b": "in", "m": "Take position, lift up, one breath" },
+      { "b": "ex", "m": "Go right", "h": 5 },
+      { "b": "in", "m": "Come up" },
+      { "b": "ex", "m": "Go left", "h": 5 },
+      { "b": "in", "m": "Come up", "h": 5 },
+      "@dogs"
     ],
     "alignment": [
       "Keep kicking the feet into the hands as you roll.",
@@ -162,13 +168,16 @@
     "english": "Camel Pose",
     "meaning": "Camel",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 13,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through to kneeling, knees hip-width, hands on the hips" },
-      { "b": "ex", "m": "Lift the chest and arch back, taking the heels", "h": 5 },
-      { "b": "in", "m": "Come up, leading with the chest" },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Jump forward, hold waist" },
+      { "b": "ex", "m": "Engage the pelvic floor", "u": true },
+      { "b": "in", "m": "Prepare by lifting the spine away from the pelvis", "u": true },
+      { "b": "ex", "m": "Hold heels to enter the posture", "h": 5 },
+      { "b": "in", "m": "Come up, hold waist" },
+      { "b": "ex", "m": "", "u": true },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep the hips over the knees.",
@@ -185,13 +194,16 @@
     "english": "Little Thunderbolt Pose",
     "meaning": "Little thunderbolt",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 13,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through to kneeling; hold the ankles" },
-      { "b": "ex", "m": "Arch back and lower the crown of the head to the floor", "h": 5 },
-      { "b": "in", "m": "Use the strength of the thighs to come up" },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Jump forward, hold waist" },
+      { "b": "ex", "m": "Engage the pelvic floor", "u": true },
+      { "b": "in", "m": "Prepare by lifting the spine away from the pelvis", "u": true },
+      { "b": "ex", "m": "Hold ankles, go back to position", "h": 5 },
+      { "b": "in", "m": "Come up, hold waist" },
+      { "b": "ex", "m": "", "u": true },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep the knees hip-width and the thighs strong.",
@@ -208,15 +220,18 @@
     "english": "Pigeon Pose A",
     "meaning": "Pigeon",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 14,
     "note": "Kapotasana A and B share one count.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through to kneeling, hands at the chest" },
-      { "b": "ex", "m": "Arch back, place the hands down and walk them to the heels; elbows on the floor", "h": 5, "p": "kapotasana-a" },
-      { "b": "in", "m": "Straighten the arms and lift the head, hands on the floor", "h": 5, "p": "kapotasana-b" },
-      { "b": "in", "m": "Come up to kneeling" },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Jump forward, hold waist" },
+      { "b": "ex", "m": "Engage the pelvic floor", "u": true },
+      { "b": "in", "m": "Prepare by lifting the spine away from the pelvis", "u": true },
+      { "b": "ex", "m": "Catch heels", "h": 5, "p": "kapotasana-a" },
+      { "b": "in", "m": "Straight arms", "h": 5, "p": "kapotasana-b" },
+      { "b": "in", "m": "Come up, hold waist" },
+      { "b": "ex", "m": "", "u": true },
+      "@vinyasa"
     ],
     "alignment": [
       "Push the hips forward over the knees as you arch back.",
@@ -249,13 +264,18 @@
     "english": "Reclining Thunderbolt Pose",
     "meaning": "Reclining thunderbolt",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 14,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through to Padmasana and bind the toes behind the back (Baddha Padmasana)" },
-      { "b": "ex", "m": "Arch back and lower the crown of the head to the floor; repeat three times", "h": 5 },
-      { "b": "in", "m": "Come up" },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Padmasana" },
+      { "b": "ex", "m": "Place the head down", "h": 5 },
+      { "m": "Go up and down three times", "u": true },
+      { "m": "Stay down", "h": 5, "u": true },
+      { "b": "in", "m": "Bring the head back up, return to Baddha Padmasana" },
+      { "b": "ex", "m": "Engage the pelvic floor, release the feet", "u": true },
+      { "b": "in", "m": "Lift the Padmasana up" },
+      "@jump-back"
     ],
     "alignment": [
       "Arch from the upper back while the knees stay down.",
@@ -272,14 +292,12 @@
     "english": "Crane Pose A",
     "meaning": "Crane",
     "drishti": "Nasagrai (tip of the nose)",
-    "note": "Bakasana A and B share one count. A is entered from standing on the floor; B is jumped into from Down Dog.",
+    "vinyasas": 11,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Step forward, place the knees on the backs of the upper arms and lift into Bakasana", "h": 5, "p": "bakasana-a" },
-      "@back",
-      { "b": "in", "m": "Jump from Down Dog directly into Bakasana", "h": 5, "p": "bakasana-b" },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Jump forward to squat, prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
     "alignment": [
       "Place the knees high, near the armpits.",
@@ -296,7 +314,13 @@
     "english": "Crane Pose B",
     "meaning": "Crane",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "bakasana-a",
+    "vinyasas": 11,
+    "steps": [
+      "@sun",
+      { "b": "in", "m": "Jump to position" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
+    ],
     "alignment": [
       "Jump light, bringing the hips high before the knees land.",
       "Land the knees on the upper arms with control."
@@ -312,13 +336,15 @@
     "meaning": "Twist dedicated to the sage Bharadvaja",
     "drishti": "Parsva (side)",
     "sides": true,
+    "vinyasas": 18,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; fold the left shin back beside the hip and take the right foot into half lotus; twist right, bind the lotus foot behind the back, left hand under the right knee", "h": 5 },
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position right side", "h": 5 },
       "@vinyasa",
-      { "b": "in", "m": "Jump through and repeat on the other side, twisting left", "h": 5 },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position left side", "h": 5 },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep both sit bones as grounded as possible.",
@@ -336,13 +362,15 @@
     "meaning": "Half lord of the fishes",
     "drishti": "Parsva (side)",
     "sides": true,
+    "vinyasas": 18,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; fold the left heel beside the right hip, step the right foot outside the left knee; twist right, left arm over the knee to hold the foot, right hand binding behind", "h": 5 },
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position right side", "h": 5 },
       "@vinyasa",
-      { "b": "in", "m": "Jump through and repeat on the other side, twisting left", "h": 5 },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position left side", "h": 5 },
+      "@vinyasa"
     ],
     "alignment": [
       "Keep the spine vertical; lift through the crown.",
@@ -360,18 +388,22 @@
     "meaning": "One foot to head",
     "drishti": "Nasagrai (tip of the nose)",
     "sides": true,
+    "vinyasas": 20,
     "note": "A: upright with hands in prayer. B: fold forward. C: lift up on the hands.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; place the right leg behind the head, hands in prayer, look up (A)", "h": 5 },
-      { "b": "ex", "m": "Fold forward, chin toward the extended shin (B)", "h": 5 },
-      { "b": "in", "m": "Come up, hands down and lift the body (C)", "h": 5 },
-      "@back",
-      { "b": "in", "m": "Jump through; left leg behind the head (A)", "h": 5 },
-      { "b": "ex", "m": "Fold forward (B)", "h": 5 },
-      { "b": "in", "m": "Come up and lift (C)", "h": 5 },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Jump around, right side" },
+      { "b": "ex", "m": "Fold forward, hold wrist", "h": 5 },
+      { "b": "in", "m": "Come up, prayer hands" },
+      { "b": "ex", "m": "", "u": true },
+      { "b": "in", "m": "Lift up, chin to shin" },
+      "@jump-back",
+      { "b": "in", "m": "Jump around, left side" },
+      { "b": "ex", "m": "Fold forward", "h": 5 },
+      { "b": "in", "m": "Come up, prayer hands" },
+      { "b": "ex", "m": "", "u": true },
+      { "b": "in", "m": "Lift up, chin to shin" },
+      "@jump-back"
     ],
     "alignment": [
       "Rotate the thigh outward from the hip before taking the leg back.",
@@ -389,12 +421,13 @@
     "english": "Both Feet Behind the Head",
     "meaning": "Two feet to head",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 12,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; place both legs behind the head, cross the ankles, balance on the sit bones with the hands in prayer", "h": 5 },
-      { "b": "in", "m": "Place the hands down and lift the body off the floor", "h": 5 },
-      "@vinyasa-bakasana",
-      "@close"
+      { "b": "in", "m": "Jump legs around, legs behind head", "h": 5 },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      { "m": "Bakasana" },
+      "@jump-back"
     ],
     "alignment": [
       "Take the first leg back fully before adding the second.",
@@ -411,12 +444,12 @@
     "english": "Yogic Sleep Pose",
     "meaning": "Yogic sleep",
     "drishti": "Broomadhya (third eye)",
+    "vinyasas": 11,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; exhale and lie down on the back" },
-      { "b": "ex", "m": "Bring both legs behind the head, cross the ankles and bind the hands behind the back", "h": 5 },
-      "@vinyasa-chakrasana",
-      "@close"
+      { "b": "in", "m": "Jump through, lie down" },
+      { "m": "Legs behind head", "h": 5 },
+      "@chakrasana"
     ],
     "alignment": [
       "Let gravity help. The back stays on the floor.",
@@ -432,15 +465,17 @@
     "english": "Firefly Pose A",
     "meaning": "Firefly",
     "drishti": "Nasagrai (tip of the nose)",
-    "note": "Tittibhasana A, B and C share one count. B is often followed by walking forward and back five steps.",
+    "vinyasas": 14,
+    "note": "Tittibhasana A, B and C share one count; the walk forward and back is part of B.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump the legs around the arms, straighten the legs forward and lift the chest", "h": 5, "p": "tittibhasana-a" },
-      { "b": "ex", "m": "Lower the feet, fold forward and bind the hands behind the back, feet together", "h": 5, "p": "tittibhasana-b" },
-      { "b": "ex", "m": "Release the bind and hold the ankles from behind, legs straightening", "h": 5, "p": "tittibhasana-c" },
-      { "b": "in", "m": "Hands down, lift back into Tittibhasana" },
-      "@vinyasa-bakasana",
-      "@close"
+      { "b": "in", "m": "Tittibhasana A", "h": 5, "p": "tittibhasana-a" },
+      { "m": "Tittibhasana B: bind hands around back, straight legs", "h": 5, "p": "tittibhasana-b" },
+      { "m": "Walk forward five times, walk back five times", "u": true, "p": "tittibhasana-b" },
+      { "m": "Fingers around ankles", "h": 5, "p": "tittibhasana-c" },
+      { "b": "in", "m": "Lift up, Tittibhasana A" },
+      { "b": "ex", "m": "Bakasana" },
+      "@jump-back"
     ],
     "alignment": [
       "Place the thighs high on the upper arms.",
@@ -487,11 +522,12 @@
     "english": "Forearm Balance",
     "meaning": "Peacock feather",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 11,
     "steps": [
       "@sun",
-      { "b": "in", "m": "From Down Dog, lower the forearms, walk the feet in and lift the legs into a forearm balance", "h": 10 },
-      "@back",
-      "@close"
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
     "alignment": [
       "Keep the forearms parallel, elbows shoulder-width.",
@@ -509,13 +545,18 @@
     "english": "Duck Pose",
     "meaning": "Duck",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 15,
     "steps": [
       "@sun",
-      { "b": "in", "m": "From Down Dog, lift into Pincha Mayurasana" },
-      { "b": "ex", "m": "Fold the legs into Padmasana and lower the knees onto the upper arms", "h": 5 },
-      { "b": "in", "m": "Lift the lotus back up to vertical, release the legs and lower down" },
-      "@back",
-      "@close"
+      { "m": "Prepare" },
+      { "m": "Lift up, Pincha Mayurasana" },
+      { "m": "Padmasana, lower", "h": 5 },
+      { "b": "in", "m": "Lift up, hold, don't jump back" },
+      "@jump-back",
+      { "b": "in", "m": "Jump forward, stand up, look up" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Return to standing", "u": true },
+      { "m": "Samasthitih", "u": true }
     ],
     "alignment": [
       "Round the back as the lotus lowers.",
@@ -533,11 +574,17 @@
     "english": "Peacock Pose",
     "meaning": "Peacock",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 9,
     "steps": [
-      "@sun",
-      { "b": "in", "m": "Jump the feet apart, place the hands between them with the fingers pointing back; elbows into the belly, extend the legs and lift", "h": 5 },
-      "@back",
-      "@close"
+      { "m": "Feet hip-width apart, fold forward, open feet, flip hands and wrists, look up" },
+      { "m": "Fold forward, head between arms" },
+      { "b": "in", "m": "Look up" },
+      { "m": "Jump back" },
+      { "b": "in", "m": "Take position", "h": 5 },
+      "@dogs",
+      { "b": "in", "m": "Jump forward, look up" },
+      { "b": "ex", "m": "Fold forward, head between arms" },
+      { "b": "in", "m": "Samasthitih", "u": true }
     ],
     "alignment": [
       "Elbows close together, pressing into the belly.",
@@ -555,11 +602,15 @@
     "english": "Crocodile Pose",
     "meaning": "Crocodile",
     "drishti": "Nasagrai (tip of the nose)",
+    "vinyasas": 9,
     "steps": [
-      "@sun4",
-      { "b": "in", "m": "Holding Chaturanga, hop the whole body forward and back, five times" },
-      "@prone",
-      "@close"
+      "@sun3",
+      { "m": "Jump back, Chaturanga Dandasana, hold" },
+      { "m": "Jump forward five times, backward five times" },
+      "@dogs",
+      { "b": "in", "m": "Jump forward, stand up, look up" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Samasthitih", "u": true }
     ],
     "alignment": [
       "Keep the body in one straight line throughout.",
@@ -576,13 +627,22 @@
     "meaning": "Horse",
     "drishti": "Nasagrai (tip of the nose)",
     "sides": true,
+    "vinyasas": 20,
     "steps": [
-      "@sun",
-      { "b": "in", "m": "From Down Dog, take the right foot into half lotus and lower onto the right knee, left foot beside it; wrap the arms and lift the chest", "h": 5 },
-      "@back",
-      { "b": "in", "m": "Repeat with the left foot in half lotus", "h": 5 },
-      "@back",
-      "@close"
+      { "b": "in", "m": "Fold right leg into half lotus, bind foot with hand" },
+      { "b": "ex", "m": "Fold forward, hands on floor" },
+      { "b": "in", "m": "Look up" },
+      { "b": "ex", "m": "Jump back, lotus foot off floor" },
+      "@dogs",
+      { "b": "in", "m": "Jump forward, take position right side", "h": 5 },
+      "@vinyasa",
+      { "b": "in", "m": "Jump forward, take position left side", "h": 5 },
+      "@vinyasa",
+      { "b": "in", "m": "Jump forward, look up, bind left foot with hand" },
+      { "b": "ex", "m": "Fold forward" },
+      { "b": "in", "m": "Look up" },
+      { "b": "ex", "m": "Stand up" },
+      { "b": "in", "m": "Samasthitih", "u": true }
     ],
     "alignment": [
       "Keep the hips level and the spine vertical.",
@@ -600,17 +660,22 @@
     "meaning": "Gate (iron bar)",
     "drishti": "Urdhva (up)",
     "sides": true,
+    "vinyasas": 20,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; fold the right leg back beside the hip, extend the left leg out to the side; reach over and hold the left foot" },
-      { "b": "ex", "m": "Turn the chest up and fold sideways over the left leg; gaze up", "h": 5 },
-      { "b": "in", "m": "Come up" },
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "b": "in", "m": "Hands to waist" },
+      { "b": "ex", "m": "Into the posture: bend right knee, lean left", "h": 5, "u": true },
+      { "b": "in", "m": "Hands to waist" },
+      { "b": "ex", "m": "", "u": true },
       "@vinyasa",
-      { "b": "in", "m": "Jump through; fold the left leg back, extend the right leg to the side" },
-      { "b": "ex", "m": "Fold sideways over the right leg", "h": 5 },
-      { "b": "in", "m": "Come up" },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, straight legs" },
+      { "b": "ex", "m": "", "u": true },
+      { "b": "in", "m": "Hands to waist" },
+      { "b": "ex", "m": "Into the posture: bend left knee, lean right", "h": 5, "u": true },
+      { "b": "in", "m": "Hands to waist" },
+      { "b": "ex", "m": "", "u": true },
+      "@vinyasa"
     ],
     "alignment": [
       "Rotate the chest toward the ceiling as you fold sideways.",
@@ -627,16 +692,18 @@
     "meaning": "Cow face",
     "drishti": "Nasagrai (tip of the nose); Urdhva (up) in B",
     "sides": true,
+    "vinyasas": 18,
     "note": "Gomukhasana A and B share one count.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; cross the right knee over the left and sit between the heels; hands on the top knee, lift the chest", "h": 5, "p": "gomukhasana-a" },
-      { "b": "in", "m": "Bind the hands behind the back, right elbow up; look up", "h": 5, "p": "gomukhasana-b" },
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position right side", "h": 5, "u": true, "p": "gomukhasana-a" },
+      { "m": "Lift arms", "h": 5, "p": "gomukhasana-b" },
       "@vinyasa",
-      { "b": "in", "m": "Jump through; cross the left knee over the right; hands on the knee", "h": 5, "p": "gomukhasana-a" },
-      { "b": "in", "m": "Bind with the left elbow up; look up", "h": 5, "p": "gomukhasana-b" },
-      "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, straight legs, sit" },
+      { "m": "Take position left side", "h": 5, "u": true, "p": "gomukhasana-a" },
+      { "m": "Lift arms", "h": 5, "p": "gomukhasana-b" },
+      "@vinyasa"
     ],
     "alignment": [
       "Stack the knees and keep both sit bones grounded.",
@@ -657,9 +724,7 @@
       "Lift the top elbow toward the ceiling.",
       "Keep the head neutral against the top arm."
     ],
-    "modifications": [
-      "Hold a strap between the hands."
-    ]
+    "modifications": ["Hold a strap between the hands."]
   },
   "supta-urdhva-pada-vajrasana": {
     "sanskrit": "Supta Urdhva Pada Vajrasana",
@@ -667,15 +732,19 @@
     "meaning": "Reclining upward-foot thunderbolt",
     "drishti": "Parsva (side)",
     "sides": true,
+    "vinyasas": 20,
     "steps": [
       "@sun",
-      { "b": "in", "m": "Jump through; exhale and lie down" },
-      { "b": "ex", "m": "Take the right foot into half lotus and bind it behind the back with the right hand; roll back over the shoulders" },
-      { "b": "in", "m": "Roll up onto the left knee and twist, left hand on the floor", "h": 5 },
-      { "b": "ex", "m": "Roll back and change sides" },
-      { "b": "in", "m": "Roll up and twist on the other side", "h": 5 },
+      { "b": "in", "m": "Jump through, lie down" },
+      { "m": "Lift legs, right half lotus, bind foot to hand" },
+      { "b": "ex", "m": "", "u": true },
+      { "b": "in", "m": "Roll up, twist right", "h": 5 },
       "@vinyasa",
-      "@close"
+      { "b": "in", "m": "Jump through, lie down" },
+      { "m": "Lift legs, left half lotus, bind foot to hand" },
+      { "b": "ex", "m": "", "u": true },
+      { "b": "in", "m": "Roll up, twist left", "h": 5 },
+      "@vinyasa"
     ],
     "alignment": [
       "Roll with momentum and keep the bind.",
@@ -691,14 +760,13 @@
     "english": "Free-Hands Headstand A",
     "meaning": "Free-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "note": "A, B and C share one count. Arm positions vary between teachers.",
+    "vinyasas": 11,
+    "note": "Arms straight in front, palms down. Arm positions vary between teachers.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Crown of the head down; arms straight in front, palms down; lift the legs to vertical", "h": 5, "p": "mukta-hasta-sirsasana-a" },
-      { "b": "in", "m": "Lower, reposition the arms out to the sides, and lift again", "h": 5, "p": "mukta-hasta-sirsasana-b" },
-      { "b": "in", "m": "Lower, reach the arms straight back with the palms up, and lift again", "h": 5, "p": "mukta-hasta-sirsasana-c" },
-      "@back",
-      "@close"
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
     "alignment": [
       "Balance on the crown with a long neck. Lift through the legs.",
@@ -714,41 +782,45 @@
     "english": "Free-Hands Headstand B",
     "meaning": "Free-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "mukta-hasta-sirsasana-a",
-    "alignment": [
-      "Press the palms down to steady the balance."
+    "vinyasas": 11,
+    "note": "Arms out to the sides. Arm positions vary between teachers.",
+    "steps": [
+      "@sun",
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
-    "modifications": [
-      "Practice near a wall."
-    ]
+    "alignment": ["Press the palms down to steady the balance."],
+    "modifications": ["Practice near a wall."]
   },
   "mukta-hasta-sirsasana-c": {
     "sanskrit": "Mukta Hasta Sirsasana C",
     "english": "Free-Hands Headstand C",
     "meaning": "Free-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "mukta-hasta-sirsasana-a",
-    "alignment": [
-      "Find the balance point on the crown before lifting."
+    "vinyasas": 11,
+    "note": "Arms reach straight back, palms up. Arm positions vary between teachers.",
+    "steps": [
+      "@sun",
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
-    "modifications": [
-      "Practice near a wall."
-    ]
+    "alignment": ["Find the balance point on the crown before lifting."],
+    "modifications": ["Practice near a wall."]
   },
   "baddha-hasta-sirsasana-a": {
     "sanskrit": "Baddha Hasta Sirsasana A",
     "english": "Bound-Hands Headstand A",
     "meaning": "Bound-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "note": "A–D share one count. A is the classic headstand with interlaced fingers; arm positions for B–D vary between teachers.",
+    "vinyasas": 11,
+    "note": "Fingers interlaced: the classic headstand.",
     "steps": [
       "@sun",
-      { "b": "in", "m": "Interlace the fingers, crown down, lift the legs (A)", "h": 5, "p": "baddha-hasta-sirsasana-a" },
-      { "b": "in", "m": "Lower; palms flat with the forearms parallel; lift (B)", "h": 5, "p": "baddha-hasta-sirsasana-b" },
-      { "b": "in", "m": "Lower; fold the arms holding opposite elbows in front of the head; lift (C)", "h": 5, "p": "baddha-hasta-sirsasana-c" },
-      { "b": "in", "m": "Lower; change the arm position; lift (D)", "h": 5, "p": "baddha-hasta-sirsasana-d" },
-      "@back",
-      "@close"
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
     ],
     "alignment": [
       "Press the forearms down and lift the shoulders.",
@@ -764,7 +836,14 @@
     "english": "Bound-Hands Headstand B",
     "meaning": "Bound-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "baddha-hasta-sirsasana-a",
+    "vinyasas": 11,
+    "note": "Palms flat, forearms parallel. Arm positions for B to D vary between teachers.",
+    "steps": [
+      "@sun",
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
+    ],
     "alignment": ["Press the palms down evenly."],
     "modifications": ["Practice near a wall."]
   },
@@ -773,7 +852,14 @@
     "english": "Bound-Hands Headstand C",
     "meaning": "Bound-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "baddha-hasta-sirsasana-a",
+    "vinyasas": 11,
+    "note": "Arms folded, holding opposite elbows in front of the head. Arm positions for B to D vary between teachers.",
+    "steps": [
+      "@sun",
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
+    ],
     "alignment": ["Keep the forearms pressing firmly into the floor."],
     "modifications": ["Practice near a wall."]
   },
@@ -782,7 +868,14 @@
     "english": "Bound-Hands Headstand D",
     "meaning": "Bound-hands headstand",
     "drishti": "Nasagrai (tip of the nose)",
-    "of": "baddha-hasta-sirsasana-a",
+    "vinyasas": 11,
+    "note": "Arm positions for B to D vary between teachers.",
+    "steps": [
+      "@sun",
+      { "m": "Prepare" },
+      { "b": "in", "m": "Lift up", "h": 5 },
+      "@jump-back"
+    ],
     "alignment": ["Lift the shoulders away from the floor."],
     "modifications": ["Practice near a wall."]
   }

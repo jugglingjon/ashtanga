@@ -96,7 +96,8 @@ Each posture is defined once and referenced by id from the series files.
 ## About the counts
 
 - **Primary Series**: follows a reference Sanskrit vinyasa count. Ekam to Shat take you from Samasthitih to Down Dog, and each posture's count ends back in Down Dog. Each posture's `vinyasas` matches the reference's total and is checked by the validator.
-- **Intermediate, Third and Fourth**: counts are reconstructed with the full-vinyasa pattern (from Samasthitih and back to standing) and may differ from published charts.
+- **Intermediate Series**: follows a reference Sanskrit vinyasa count. Most postures run from Samasthitih to Down Dog and back to Down Dog, as in the Primary Series. Shalabhasana to Parsva Dhanurasana lower to the floor at Chatvari, and Karandavasana, Mayurasana, Nakrasana and Vatayanasana end standing. Bakasana A and B and each of the seven headstands have a count of their own.
+- **Third and Fourth**: counts are reconstructed with the full-vinyasa pattern (from Samasthitih and back to standing) and may differ from published charts.
 - **Fourth Series**: the posture list varies the most between sources, especially after Marichyasana H, and several postures are marked `pending`.
 
 Everything should be reviewed by a qualified teacher before you rely on it.
